@@ -1,0 +1,26 @@
+{
+  "name": "26℃ 智能穿搭助手",
+  "short_name": "26℃穿搭",
+  "description": "实时感知当地温度，遵循 26℃ 穿衣法则给出穿搭建议，支持离线个人衣橱管理。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2f6bff",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
